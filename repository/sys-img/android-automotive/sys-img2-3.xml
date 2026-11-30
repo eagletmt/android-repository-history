@@ -1000,7 +1000,7 @@ This is the microXR Emulator System Image SDK License Agreement
       <abi>arm64-v8a</abi>
     </type-details>
     <revision>
-      <major>1</major>
+      <major>2</major>
     </revision>
     <display-name>Android Automotive with Google Play arm64-v8a System Image</display-name>
     <uses-license ref="android-sdk-preview-license"/>
@@ -1017,9 +1017,9 @@ This is the microXR Emulator System Image SDK License Agreement
     <archives>
       <archive>
         <complete>
-          <size>1478834095</size>
-          <checksum type="sha1">878e41029adf8ea6c137a87d4dbadb1a19eb9148</checksum>
-          <url>arm64-v8a-36.1_playstore_r01.zip</url>
+          <size>1478862133</size>
+          <checksum type="sha1">a571dd6eaf76f1cbc8478218a270c6a2d4648417</checksum>
+          <url>arm64-v8a-36.1_playstore_r02.zip</url>
         </complete>
       </archive>
     </archives>
@@ -1044,7 +1044,7 @@ This is the microXR Emulator System Image SDK License Agreement
       <abi>x86_64</abi>
     </type-details>
     <revision>
-      <major>1</major>
+      <major>2</major>
     </revision>
     <display-name>Android Automotive with Google Play x86_64 System Image</display-name>
     <uses-license ref="android-sdk-preview-license"/>
@@ -1061,9 +1061,9 @@ This is the microXR Emulator System Image SDK License Agreement
     <archives>
       <archive>
         <complete>
-          <size>1539797758</size>
-          <checksum type="sha1">5bfd9673ba42a2aa11cc7a2ffd142bc80a955987</checksum>
-          <url>x86_64-36.1_playstore_r01.zip</url>
+          <size>1539848300</size>
+          <checksum type="sha1">63124c81bf84428f7ac328919503179e519840ad</checksum>
+          <url>x86_64-36.1_playstore_r02.zip</url>
         </complete>
       </archive>
     </archives>
@@ -1088,7 +1088,7 @@ This is the microXR Emulator System Image SDK License Agreement
       <abi>arm64-v8a</abi>
     </type-details>
     <revision>
-      <major>1</major>
+      <major>2</major>
     </revision>
     <display-name>Android Automotive with Google APIs arm64-v8a System Image</display-name>
     <uses-license ref="android-sdk-preview-license"/>
@@ -1105,9 +1105,9 @@ This is the microXR Emulator System Image SDK License Agreement
     <archives>
       <archive>
         <complete>
-          <size>1488333461</size>
-          <checksum type="sha1">ac278b4d775ae66d7a5968ccc83f9561d3d4f8d9</checksum>
-          <url>arm64-v8a-36.1_r01.zip</url>
+          <size>1488356452</size>
+          <checksum type="sha1">532d20bcdd1196b1938d395a78eda8fe44da5d88</checksum>
+          <url>arm64-v8a-36.1_r02.zip</url>
         </complete>
       </archive>
     </archives>
@@ -1132,7 +1132,7 @@ This is the microXR Emulator System Image SDK License Agreement
       <abi>x86_64</abi>
     </type-details>
     <revision>
-      <major>1</major>
+      <major>2</major>
     </revision>
     <display-name>Android Automotive with Google APIs x86_64 System Image</display-name>
     <uses-license ref="android-sdk-preview-license"/>
@@ -1149,9 +1149,9 @@ This is the microXR Emulator System Image SDK License Agreement
     <archives>
       <archive>
         <complete>
-          <size>1536952393</size>
-          <checksum type="sha1">29338babe8f39b3ccbfbf01b954b003a28b1255b</checksum>
-          <url>x86_64-36.1_r01.zip</url>
+          <size>1536986492</size>
+          <checksum type="sha1">a326708cbc1def327b1bd69c3fc6da6d4f855d4b</checksum>
+          <url>x86_64-36.1_r02.zip</url>
         </complete>
       </archive>
     </archives>
