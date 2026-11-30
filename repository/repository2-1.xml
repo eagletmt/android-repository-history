@@ -1893,6 +1893,45 @@ June 2014.
       </archive>
     </archives>
   </remotePackage>
+  <remotePackage path="ndk;31.0.16996043">
+    <type-details xsi:type="generic:genericDetailsType"/>
+    <revision>
+      <major>31</major>
+      <minor>0</minor>
+      <micro>16996043</micro>
+      <preview>1</preview>
+    </revision>
+    <display-name>NDK (Side by side) 31.0.16996043</display-name>
+    <uses-license ref="android-sdk-preview-license"/>
+    <channelRef ref="channel-1"/>
+    <archives>
+      <archive>
+        <complete>
+          <size>790644945</size>
+          <checksum>2447e89ff0cba8cfd78a8d9cc5030a8fb9c20c40</checksum>
+          <url>android-ndk-r31-beta1-linux-x86_64.zip</url>
+        </complete>
+        <host-os>linux</host-os>
+        <host-bits>64</host-bits>
+      </archive>
+      <archive>
+        <complete>
+          <size>1029546866</size>
+          <checksum>6e7e5dde6e0b7c3fe7c4ef8fa8a4958ac59a99b5</checksum>
+          <url>android-ndk-r31-beta1-darwin.zip</url>
+        </complete>
+        <host-os>macosx</host-os>
+      </archive>
+      <archive>
+        <complete>
+          <size>763406116</size>
+          <checksum>e2881e9df4ef2b150c5aeb01a7a310ee36d301cb</checksum>
+          <url>android-ndk-r31-beta1-windows.zip</url>
+        </complete>
+        <host-os>windows</host-os>
+      </archive>
+    </archives>
+  </remotePackage>
   <remotePackage path="ndk;30.0.16248370">
     <type-details xsi:type="generic:genericDetailsType"/>
     <revision>
