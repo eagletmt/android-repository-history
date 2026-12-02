@@ -980,6 +980,60 @@ This is the microXR Emulator System Image SDK License Agreement
   <channel id="channel-1">beta</channel>
   <channel id="channel-2">dev</channel>
   <channel id="channel-3">canary</channel>
+  <remotePackage path="system-images;android-37.2;android-wear-signed;arm64-v8a">
+    <type-details xsi:type="sys-img:sysImgDetailsType">
+      <api-level>37.2</api-level>
+      <extension-level>24</extension-level>
+      <base-extension>true</base-extension>
+      <tag>
+        <id>android-wear</id>
+        <display>Wear OS 7.1</display>
+      </tag>
+      <abi>arm64-v8a</abi>
+    </type-details>
+    <revision>
+      <major>1</major>
+    </revision>
+    <display-name>Wear OS 7.1 ARM 64 v8a System Image (signed)</display-name>
+    <uses-license ref="android-sdk-license"/>
+    <channelRef ref="channel-0"/>
+    <archives>
+      <archive>
+        <complete>
+          <size>1312812553</size>
+          <checksum type="sha1">8e0d938e4c8fc6670b5072a42ecd76e1adbb8763</checksum>
+          <url>arm64-v8a-37.2_signed_r01.zip</url>
+        </complete>
+      </archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="system-images;android-37.2;android-wear-signed;x86_64">
+    <type-details xsi:type="sys-img:sysImgDetailsType">
+      <api-level>37.2</api-level>
+      <extension-level>24</extension-level>
+      <base-extension>true</base-extension>
+      <tag>
+        <id>android-wear</id>
+        <display>Wear OS 7.1</display>
+      </tag>
+      <abi>x86_64</abi>
+    </type-details>
+    <revision>
+      <major>1</major>
+    </revision>
+    <display-name>Wear OS 7.1 Intel x86_64 Atom System Image (signed)</display-name>
+    <uses-license ref="android-sdk-license"/>
+    <channelRef ref="channel-0"/>
+    <archives>
+      <archive>
+        <complete>
+          <size>1345149548</size>
+          <checksum type="sha1">2d1ec48da8cf97ce334fe60cf8588597141cc79f</checksum>
+          <url>x86_64-37.2_signed_r01.zip</url>
+        </complete>
+      </archive>
+    </archives>
+  </remotePackage>
   <remotePackage path="system-images;android-37.2-beta1;android-wear-signed;arm64-v8a">
     <type-details xsi:type="sys-img:sysImgDetailsType">
       <api-level>37.2</api-level>
