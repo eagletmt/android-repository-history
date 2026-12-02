@@ -9633,6 +9633,52 @@ June 2014.
       </archive>
     </archives>
   </remotePackage>
+  <remotePackage path="cmdline-tools;24.0">
+    <type-details xsi:type="generic:genericDetailsType"/>
+    <revision>
+      <major>24</major>
+      <minor>0</minor>
+    </revision>
+    <display-name>Android SDK Command-line Tools</display-name>
+    <uses-license ref="android-sdk-license"/>
+    <channelRef ref="channel-0"/>
+    <archives>
+      <archive>
+        <complete>
+          <size>172115615</size>
+          <checksum type="sha1">004febf4fc1c08a429c3a8bb9811ce5b48c69652</checksum>
+          <url>commandlinetools-linux-17093898_latest.zip</url>
+        </complete>
+        <host-os>linux</host-os>
+      </archive>
+      <archive>
+        <complete>
+          <size>149016571</size>
+          <checksum type="sha1">cb496b3939f2e07eb999cf766d5201641c485d2f</checksum>
+          <url>commandlinetools-mac_x86_64-17093898_latest.zip</url>
+        </complete>
+        <host-os>macosx</host-os>
+        <host-arch>x64</host-arch>
+      </archive>
+      <archive>
+        <complete>
+          <size>148818148</size>
+          <checksum type="sha1">5b48dd166df0f8c1fd468a2420f1b763df069a9c</checksum>
+          <url>commandlinetools-mac_arm64-17093898_latest.zip</url>
+        </complete>
+        <host-os>macosx</host-os>
+        <host-arch>aarch64</host-arch>
+      </archive>
+      <archive>
+        <complete>
+          <size>148405829</size>
+          <checksum type="sha1">967ec3b35648fec8bb5720e2745b04073767a1ce</checksum>
+          <url>commandlinetools-win-17093898_latest.zip</url>
+        </complete>
+        <host-os>windows</host-os>
+      </archive>
+    </archives>
+  </remotePackage>
   <remotePackage path="cmdline-tools;23.0">
     <type-details xsi:type="generic:genericDetailsType"/>
     <revision>
@@ -10488,7 +10534,7 @@ June 2014.
   <remotePackage path="cmdline-tools;latest">
     <type-details xsi:type="generic:genericDetailsType"/>
     <revision>
-      <major>23</major>
+      <major>24</major>
       <minor>0</minor>
     </revision>
     <display-name>Android SDK Command-line Tools (latest)</display-name>
@@ -10497,35 +10543,35 @@ June 2014.
     <archives>
       <archive>
         <complete>
-          <size>181052239</size>
-          <checksum type="sha1">e025545c62a8e64c7559119566a569fb1dec5f60</checksum>
-          <url>commandlinetools-linux-16111833_latest.zip</url>
+          <size>172115615</size>
+          <checksum type="sha1">004febf4fc1c08a429c3a8bb9811ce5b48c69652</checksum>
+          <url>commandlinetools-linux-17093898_latest.zip</url>
         </complete>
         <host-os>linux</host-os>
       </archive>
       <archive>
         <complete>
-          <size>155582504</size>
-          <checksum type="sha1">112cf9618794a997ff273537d55bee02c22abffe</checksum>
-          <url>commandlinetools-mac_x86_64-16111833_latest.zip</url>
+          <size>149016571</size>
+          <checksum type="sha1">cb496b3939f2e07eb999cf766d5201641c485d2f</checksum>
+          <url>commandlinetools-mac_x86_64-17093898_latest.zip</url>
         </complete>
         <host-os>macosx</host-os>
         <host-arch>x64</host-arch>
       </archive>
       <archive>
         <complete>
-          <size>155384151</size>
-          <checksum type="sha1">ad03dc49bfacfd52c110b14104ea548b8a07e830</checksum>
-          <url>commandlinetools-mac_arm64-16111833_latest.zip</url>
+          <size>148818148</size>
+          <checksum type="sha1">5b48dd166df0f8c1fd468a2420f1b763df069a9c</checksum>
+          <url>commandlinetools-mac_arm64-17093898_latest.zip</url>
         </complete>
         <host-os>macosx</host-os>
         <host-arch>aarch64</host-arch>
       </archive>
       <archive>
         <complete>
-          <size>154957218</size>
-          <checksum type="sha1">57d04f2d75eb8e8fffc5000a987e5de4b5a63e9d</checksum>
-          <url>commandlinetools-win-16111833_latest.zip</url>
+          <size>148405829</size>
+          <checksum type="sha1">967ec3b35648fec8bb5720e2745b04073767a1ce</checksum>
+          <url>commandlinetools-win-17093898_latest.zip</url>
         </complete>
         <host-os>windows</host-os>
       </archive>
