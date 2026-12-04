@@ -5730,6 +5730,44 @@ June 2014.
       </archive>
     </archives>
   </remotePackage>
+  <remotePackage path="build-tools;38.0.0-rc1">
+    <type-details xsi:type="generic:genericDetailsType"/>
+    <revision>
+      <major>38</major>
+      <minor>0</minor>
+      <micro>0</micro>
+      <preview>1</preview>
+    </revision>
+    <display-name>Android SDK Build-Tools 38-rc1</display-name>
+    <uses-license ref="android-sdk-preview-license"/>
+    <channelRef ref="channel-0"/>
+    <archives>
+      <archive>
+        <complete>
+          <size>69477448</size>
+          <checksum>4bf823dfab75009ba857253f01a45c7a9362b91d</checksum>
+          <url>build-tools_r38-rc1_linux.zip</url>
+        </complete>
+        <host-os>linux</host-os>
+      </archive>
+      <archive>
+        <complete>
+          <size>62769249</size>
+          <checksum>f350275e0108c0933a922357f74a6e2728db6753</checksum>
+          <url>build-tools_r38-rc1_windows.zip</url>
+        </complete>
+        <host-os>windows</host-os>
+      </archive>
+      <archive>
+        <complete>
+          <size>84603693</size>
+          <checksum>de81e64928b5587dcfa7c20bd24095d18fdeaeb4</checksum>
+          <url>build-tools_r38-rc1_macosx.zip</url>
+        </complete>
+        <host-os>macosx</host-os>
+      </archive>
+    </archives>
+  </remotePackage>
   <remotePackage path="build-tools;37.0.0">
     <type-details xsi:type="generic:genericDetailsType"/>
     <revision>
