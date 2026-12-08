@@ -10628,6 +10628,43 @@ June 2014.
     <revision>
       <major>37</major>
       <minor>0</minor>
+      <micro>4</micro>
+    </revision>
+    <display-name>Android SDK Platform-Tools</display-name>
+    <uses-license ref="android-sdk-preview-license"/>
+    <channelRef ref="channel-2"/>
+    <archives>
+      <archive>
+        <complete>
+          <size>9562182</size>
+          <checksum>ea47cb02c83c6194957d618fe62c3d68bccd7f38</checksum>
+          <url>platform-tools_r37.0.4-linux.zip</url>
+        </complete>
+        <host-os>linux</host-os>
+      </archive>
+      <archive>
+        <complete>
+          <size>16602139</size>
+          <checksum>d3a7b6bec229a1f6d4a820ca5b22eefbafdeb08f</checksum>
+          <url>platform-tools_r37.0.4-darwin.zip</url>
+        </complete>
+        <host-os>macosx</host-os>
+      </archive>
+      <archive>
+        <complete>
+          <size>8186951</size>
+          <checksum>1f41bf0a29e264e62226a9800c7e5b7c0f2b39e8</checksum>
+          <url>platform-tools_r37.0.4-win.zip</url>
+        </complete>
+        <host-os>windows</host-os>
+      </archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="platform-tools">
+    <type-details xsi:type="generic:genericDetailsType"/>
+    <revision>
+      <major>37</major>
+      <minor>0</minor>
       <micro>3</micro>
     </revision>
     <display-name>Android SDK Platform-Tools</display-name>
