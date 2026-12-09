@@ -300,6 +300,30 @@ June 2014.
   <channel id="channel-1">beta</channel>
   <channel id="channel-2">dev</channel>
   <channel id="channel-3">canary</channel>
+  <remotePackage path="platforms;android-37.2-ext25">
+    <type-details xsi:type="sdk:platformDetailsType">
+      <api-level>37.2x</api-level>
+      <codename></codename>
+      <extension-level>25</extension-level>
+      <base-extension>false</base-extension>
+      <layoutlib api="15"/>
+    </type-details>
+    <revision>
+      <major>1</major>
+    </revision>
+    <display-name>Android SDK Platform 37.2-ext25</display-name>
+    <uses-license ref="android-sdk-license"/>
+    <channelRef ref="channel-0"/>
+    <archives>
+      <archive>
+        <complete>
+          <size>68341428</size>
+          <checksum type="sha1">3587d7a2473cc888b58e99e5dccc2ba40df23b60</checksum>
+          <url>platform-37.2-ext25_r01.zip</url>
+        </complete>
+      </archive>
+    </archives>
+  </remotePackage>
   <remotePackage path="platforms;android-38.0-beta1">
     <type-details xsi:type="sdk:platformDetailsType">
       <api-level>37.2</api-level>
