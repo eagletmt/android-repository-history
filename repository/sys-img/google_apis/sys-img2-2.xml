@@ -2815,7 +2815,7 @@ This is the microXR Emulator System Image SDK License Agreement
       <major>14</major>
     </revision>
     <display-name>Google APIs Intel x86_64 Atom System Image</display-name>
-    <uses-license ref="android-sdk-preview-license"/>
+    <uses-license ref="android-sdk-license"/>
     <dependencies>
       <dependency path="emulator">
         <min-revision>
@@ -2853,7 +2853,7 @@ This is the microXR Emulator System Image SDK License Agreement
       <major>8</major>
     </revision>
     <display-name>Google APIs Intel x86_64 Atom System Image</display-name>
-    <uses-license ref="android-sdk-preview-license"/>
+    <uses-license ref="android-sdk-license"/>
     <dependencies>
       <dependency path="emulator">
         <min-revision>
