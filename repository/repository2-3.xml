@@ -300,6 +300,30 @@ June 2014.
   <channel id="channel-1">beta</channel>
   <channel id="channel-2">dev</channel>
   <channel id="channel-3">canary</channel>
+  <remotePackage path="platforms;android-38.0-beta2">
+    <type-details xsi:type="sdk:platformDetailsType">
+      <api-level>37.2</api-level>
+      <codename>DEV</codename>
+      <extension-level>25</extension-level>
+      <base-extension>true</base-extension>
+      <layoutlib api="15"/>
+    </type-details>
+    <revision>
+      <major>2</major>
+    </revision>
+    <display-name>Android SDK Platform 38.0-beta2</display-name>
+    <uses-license ref="android-sdk-license"/>
+    <channelRef ref="channel-0"/>
+    <archives>
+      <archive>
+        <complete>
+          <size>70513948</size>
+          <checksum type="sha1">040b00db3118f992a3523697ec1dca7a27e28dbe</checksum>
+          <url>platform-38.0-beta2_r02.zip</url>
+        </complete>
+      </archive>
+    </archives>
+  </remotePackage>
   <remotePackage path="platforms;android-canary-20261209">
     <type-details xsi:type="sdk:platformDetailsType">
       <api-level>37.2</api-level>
@@ -6648,6 +6672,44 @@ June 2014.
         </complete>
         <host-os>windows</host-os>
         <host-arch>x64</host-arch>
+      </archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="build-tools;38.0.0-rc2">
+    <type-details xsi:type="generic:genericDetailsType"/>
+    <revision>
+      <major>38</major>
+      <minor>0</minor>
+      <micro>0</micro>
+      <preview>2</preview>
+    </revision>
+    <display-name>Android SDK Build-Tools 38-rc2</display-name>
+    <uses-license ref="android-sdk-preview-license"/>
+    <channelRef ref="channel-0"/>
+    <archives>
+      <archive>
+        <complete>
+          <size>69521655</size>
+          <checksum type="sha1">ca5e3a70e7393d6fe06ff90f22f8a0d69432050c</checksum>
+          <url>build-tools_r38-rc2_linux.zip</url>
+        </complete>
+        <host-os>linux</host-os>
+      </archive>
+      <archive>
+        <complete>
+          <size>62797014</size>
+          <checksum type="sha1">e3a52e810a31ab4d9429bba429de117fe4fd1e5d</checksum>
+          <url>build-tools_r38-rc2_windows.zip</url>
+        </complete>
+        <host-os>windows</host-os>
+      </archive>
+      <archive>
+        <complete>
+          <size>84636972</size>
+          <checksum type="sha1">dc3ac55286c51454c5240bdf340d260c63c633f3</checksum>
+          <url>build-tools_r38-rc2_macosx.zip</url>
+        </complete>
+        <host-os>macosx</host-os>
       </archive>
     </archives>
   </remotePackage>
