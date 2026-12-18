@@ -10398,6 +10398,43 @@ June 2014.
       </archive>
     </archives>
   </remotePackage>
+  <remotePackage path="cmake;4.4.5">
+    <type-details xsi:type="generic:genericDetailsType"/>
+    <revision>
+      <major>4</major>
+      <minor>4</minor>
+      <micro>5</micro>
+    </revision>
+    <display-name>CMake 4.4.5</display-name>
+    <uses-license ref="android-sdk-license"/>
+    <channelRef ref="channel-0"/>
+    <archives>
+      <archive>
+        <complete>
+          <size>33988392</size>
+          <checksum type="sha1">3ca6a09505f014957714ad9fced7bf1180920376</checksum>
+          <url>cmake-4.4.5-linux.zip</url>
+        </complete>
+        <host-os>linux</host-os>
+      </archive>
+      <archive>
+        <complete>
+          <size>49449238</size>
+          <checksum type="sha1">b3496f57ab4d785eb56bf5ca68f83373c94efc77</checksum>
+          <url>cmake-4.4.5-darwin.zip</url>
+        </complete>
+        <host-os>macosx</host-os>
+      </archive>
+      <archive>
+        <complete>
+          <size>22947759</size>
+          <checksum type="sha1">d2130787eda5e5781e58774991d9d1a9f64f782c</checksum>
+          <url>cmake-4.4.5-windows.zip</url>
+        </complete>
+        <host-os>windows</host-os>
+      </archive>
+    </archives>
+  </remotePackage>
   <remotePackage path="cmake;4.1.2">
     <type-details xsi:type="generic:genericDetailsType"/>
     <revision>
