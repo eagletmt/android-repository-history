@@ -11798,6 +11798,64 @@ June 2014.
       </archive>
     </archives>
   </remotePackage>
+  <remotePackage path="emulators;17269585">
+    <type-details xsi:type="generic:genericDetailsType"/>
+    <revision>
+      <major>37</major>
+      <minor>1</minor>
+      <micro>12</micro>
+    </revision>
+    <display-name>Android Emulator (Preview)</display-name>
+    <uses-license ref="android-sdk-preview-license"/>
+    <dependencies>
+      <dependency path="emulator">
+        <min-revision>
+          <major>36</major>
+          <minor>6</minor>
+          <micro>11</micro>
+        </min-revision>
+      </dependency>
+    </dependencies>
+    <channelRef ref="channel-2"/>
+    <archives>
+      <archive>
+        <complete>
+          <size>113643153</size>
+          <checksum type="sha1">910640f6f515d5eb75e1f1f68ddeacdedfcbefd5</checksum>
+          <url>emulator_linux_x64-17269585.zip</url>
+        </complete>
+        <host-os>linux</host-os>
+        <host-arch>x64</host-arch>
+      </archive>
+      <archive>
+        <complete>
+          <size>243354197</size>
+          <checksum type="sha1">b1d33897a88cdb5c3d148825709a7fc605efa33b</checksum>
+          <url>emulator_darwin_aarch64-17269585.zip</url>
+        </complete>
+        <host-os>macosx</host-os>
+        <host-arch>aarch64</host-arch>
+      </archive>
+      <archive>
+        <complete>
+          <size>105302575</size>
+          <checksum type="sha1">5b3b1e7d918c0ae9cf048dc072b1bf42cf24481f</checksum>
+          <url>emulator_windows_x64-17269585.zip</url>
+        </complete>
+        <host-os>windows</host-os>
+        <host-arch>x64</host-arch>
+      </archive>
+      <archive>
+        <complete>
+          <size>101186823</size>
+          <checksum type="sha1">41514b30e1223731c3819008dd5c095727dbe1c3</checksum>
+          <url>emulator_windows_aarch64-17269585.zip</url>
+        </complete>
+        <host-os>windows</host-os>
+        <host-arch>aarch64</host-arch>
+      </archive>
+    </archives>
+  </remotePackage>
   <remotePackage path="emulators;17204250">
     <type-details xsi:type="generic:genericDetailsType"/>
     <revision>
@@ -12485,7 +12543,7 @@ June 2014.
     <revision>
       <major>37</major>
       <minor>1</minor>
-      <micro>11</micro>
+      <micro>12</micro>
     </revision>
     <display-name>Android Emulator (Preview) (latest)</display-name>
     <uses-license ref="android-sdk-preview-license"/>
@@ -12502,36 +12560,36 @@ June 2014.
     <archives>
       <archive>
         <complete>
-          <size>113648015</size>
-          <checksum type="sha1">223d17fa5f398c6ca6f689657e5f825a0cc3b025</checksum>
-          <url>emulator_linux_x64-17204250.zip</url>
+          <size>113643153</size>
+          <checksum type="sha1">910640f6f515d5eb75e1f1f68ddeacdedfcbefd5</checksum>
+          <url>emulator_linux_x64-17269585.zip</url>
         </complete>
         <host-os>linux</host-os>
         <host-arch>x64</host-arch>
       </archive>
       <archive>
         <complete>
-          <size>243356000</size>
-          <checksum type="sha1">80ace319892b8a002ed339f2f8fd94f8171ac4fe</checksum>
-          <url>emulator_darwin_aarch64-17204250.zip</url>
+          <size>243354197</size>
+          <checksum type="sha1">b1d33897a88cdb5c3d148825709a7fc605efa33b</checksum>
+          <url>emulator_darwin_aarch64-17269585.zip</url>
         </complete>
         <host-os>macosx</host-os>
         <host-arch>aarch64</host-arch>
       </archive>
       <archive>
         <complete>
-          <size>105308651</size>
-          <checksum type="sha1">a8cf5f4816b0f6c1af5a82fbd417c150456a85da</checksum>
-          <url>emulator_windows_x64-17204250.zip</url>
+          <size>105302575</size>
+          <checksum type="sha1">5b3b1e7d918c0ae9cf048dc072b1bf42cf24481f</checksum>
+          <url>emulator_windows_x64-17269585.zip</url>
         </complete>
         <host-os>windows</host-os>
         <host-arch>x64</host-arch>
       </archive>
       <archive>
         <complete>
-          <size>101190235</size>
-          <checksum type="sha1">7c9acc5316a5059cb13671427555b98242ac7a4d</checksum>
-          <url>emulator_windows_aarch64-17204250.zip</url>
+          <size>101186823</size>
+          <checksum type="sha1">41514b30e1223731c3819008dd5c095727dbe1c3</checksum>
+          <url>emulator_windows_aarch64-17269585.zip</url>
         </complete>
         <host-os>windows</host-os>
         <host-arch>aarch64</host-arch>
